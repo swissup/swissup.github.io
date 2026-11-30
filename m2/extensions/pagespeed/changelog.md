@@ -8,6 +8,23 @@ category: Pagespeed
 
 # Changelog
 
+### Version 1.22.0
+
+> November 30, 2026
+
+#### Added
+
+- **Speed up services that load from other websites**: tools like Google Tag Manager, chat widgets or analytics are started by scripts, so Pagespeed could not know about them in advance and never gave them a head start. You can now list them yourself in *Stores › Configuration › Swissup › Pagespeed › Preload, Dns-prefetch and Preconnect › Additional domains to preconnect*, one web address per line. Keep the list to the two or three that matter most on your pages — each one takes a little of your visitor's bandwidth.
+
+#### Fixed
+
+- **The head start Pagespeed prepares is no longer wasted**: Pagespeed starts connecting to other websites before your page asks for them, to save your visitors a moment. Those connections were prepared in a way most browsers could not reuse, so a second connection was opened anyway and the time was lost. Google PageSpeed Insights reported this as a warning about unused preconnects. They are now prepared correctly.
+- **More of the services your pages use are given a head start**: anything served from a sub-address of your own store, such as *static.yourstore.com*, or from an address using a port other than the usual one, was skipped and got no head start at all. These are now included.
+
+**Please note:** this update changes the module's internals, so your usual update routine must run *setup:upgrade* and *setup:di:compile*. If your store runs in developer mode, also clear the *generated* folder.
+
+---
+
 ### Version 1.21.13
 
 > November 25, 2026
