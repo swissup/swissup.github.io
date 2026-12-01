@@ -8,6 +8,19 @@ category: KnowledgeBase
 
 # Changelog
 
+### Version 1.1.48
+
+> December 1, 2026
+
+ - Turning the Knowledge Base off now hides it completely: article links return "not found", and article URLs are left out of your sitemap.
+ - Article links that do not point to an article now show the standard "not found" page.
+ - Staff with a custom admin role can now open the New Article and Edit Article screens.
+ - Enabling or disabling several articles at once now always applies to the whole selection.
+ - Admin delete and enable/disable actions now run only from the admin panel.
+ - Article content is checked against the same HTML rules as CMS pages, so an editor who only manages the Knowledge Base cannot save content that a CMS page would reject.
+ - Storefront search now returns results for terms containing quotation marks.
+ - Fixed a malformed line in the English translation file.
+
 ### Version 1.1.47
 
 > October 8, 2026
