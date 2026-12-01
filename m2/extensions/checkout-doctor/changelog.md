@@ -7,12 +7,32 @@ category: Checkout Doctor
 
 # Changelog
 
+### Version 1.0.14
+
+> December 1, 2026
+
+ -  Show the refused coupon code on the session event.
+ -  Do not report false positive CSP violation caused by client's ad blocker.
+
 ### Version 1.0.13
 
 > November 24, 2026
 
  -  Better ignoring of the third-party fetch request blocked by adblockers.
  -  Store longer backtraces for js errors.
+
+### Version 1.0.12
+
+> November 23, 2026
+
+ -  Show the broken ajax response for `[object Object]` errors.
+ -  Do not report customer-data errors caused by a page redirect (Magento < 2.4.8).
+
+### Version 1.0.11
+
+> November 20, 2026
+
+ -  Fix admin panel parse error when HTML minification is enabled.
 
 ### Version 1.0.10
 
