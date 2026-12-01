@@ -8,6 +8,22 @@ category: Pagespeed
 
 # Changelog
 
+### Version 1.23.0
+
+> December 1, 2026
+
+#### Added
+
+- **Limit how many other websites get a head start**: Pagespeed prepares connections to the websites your pages pull content from, so they load a moment sooner. A page that uses many of them — image servers, fonts, chat, reviews, analytics — can end up preparing a dozen, and every one that goes unused spends your visitor's bandwidth and battery for nothing. A new setting, *Stores › Configuration › Swissup › Pagespeed › Preload, Dns-prefetch and Preconnect › Max preconnect links*, caps the list: the domains you listed yourself come first, then the ones found in the page, and anything past the limit is dropped. It is set to 0 by default, which means no limit and no change for your store — a handful is usually right.
+
+#### Fixed
+
+- **Edits to your theme's critical CSS take effect again**: with Magento's *Minify CSS Files* setting on, changes to a critical CSS file in your theme never reached the live page. The copy published the last time your static files were deployed was used instead, and clearing the cache did not help. Your edited file is used again, and Pagespeed now compresses it before putting it into the page.
+
+**Please note:** this update changes the module's internals, so your usual update routine must run *setup:upgrade* and *setup:di:compile*. If your store runs in developer mode, also clear the *generated* folder.
+
+---
+
 ### Version 1.22.0
 
 > November 30, 2026
