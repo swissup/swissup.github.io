@@ -7,6 +7,12 @@ category: Checkout Doctor
 
 # Changelog
 
+### Version 1.0.17
+
+> December 2, 2026
+
+ -  Group Mollie errors that differ only by payment id (`tr_...`, `ord_...`) the same way as Stripe ones.
+
 ### Version 1.0.16
 
 > December 2, 2026
