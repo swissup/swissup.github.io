@@ -7,6 +7,12 @@ category: Checkout Doctor
 
 # Changelog
 
+### Version 1.0.15
+
+> December 2, 2026
+
+ -  Group Stripe errors that differ only by payment id (`pi_...`, `req_...`) into one error.
+
 ### Version 1.0.14
 
 > December 1, 2026
