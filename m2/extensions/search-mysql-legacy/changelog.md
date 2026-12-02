@@ -8,6 +8,16 @@ category: Legacy Mysql Search
 
 # Changelog
 
+### Version 1.1.15
+
+> Dec 2, 2026
+
+ - Security: High — improved protection of catalog search against very heavy requests. Search now works with the first 10,000 matches instead of loading every match at once.
+ - Fixed: search results are split into pages again. On some stores every found product appeared on a single page and the page links did nothing.
+ - Fixed: filters on the search results page work reliably again. Narrowing a search by a filter could end with an error, and on stores that keep stock in several locations some available products could be missing from the list.
+ - Please note: search now shows at most 10,000 results. No action needed — shoppers refine their search long before reaching that point.
+ - Please note: ranking changes a little on stores with configurable products or stock in several locations. Products that match in more than one place now appear slightly higher.
+
 ### Version 1.1.14
 
 > Oct 8, 2026
