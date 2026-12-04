@@ -197,6 +197,18 @@ category: Breeze Content Builder
 
 ## Breeze Layout Builder
 
+### 1.3.4
+
+ -  Layout Builder now works for store views that use their own domain. Requires Breeze Theme Editor 1.1.0 and Breeze Content Builder 1.3.2.
+
+### 1.3.3
+
+ -  Fixed: sending the contact form in the editor preview no longer takes the preview out of the editor
+
+### 1.3.2
+
+ -  CSS Class picker for Layout Builder components
+
 ### 1.3.1
 
  -  Security: Critical — strengthened authorization for layout previews.
