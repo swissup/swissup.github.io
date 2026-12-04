@@ -11,11 +11,11 @@ category: Breeze Theme Editor
 
 1. Go to **Stores > Configuration > Swissup > Breeze Theme Editor**
 2. Set **Enable Theme Editor** to **Yes** and save
-3. Click **"Open Frontend in Theme Editor Mode"**
+3. Open **Swissup > Breeze > Theme Editor** in the admin menu
 
-The storefront opens with the editor panel on the right side.
+The storefront opens in a preview frame, with the settings panel on the left side.
 
-> The URL contains an access token valid for **3 hours**. You can copy and share this URL — no admin login is required to use it.
+> Store views on their own domain are supported since version 1.1.0. See [Store Views on Their Own Domain](../#store-views-on-their-own-domain).
 
 ## Editor Panel Overview
 

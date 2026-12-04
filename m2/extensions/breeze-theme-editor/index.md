@@ -22,7 +22,7 @@ Visual theme customization tool for Magento 2 Breeze and Hyvä themes.
 - **Multi-Store Support**: Different settings per store view
 - **Import/Export**: Share configurations between stores
 - **Presets**: Quick theme switching (Light/Dark modes)
-- **Secure Access**: Token-based authentication with 3-hour sessions
+- **Admin-Only Access**: Runs inside Magento Admin, guarded by ACL roles
 
 ## Contents
 
@@ -42,16 +42,29 @@ Visual theme customization tool for Magento 2 Breeze and Hyvä themes.
    - Select **Yes** to enable
    - Save configuration
 
-2. **Access Theme Editor**:
-   - In the same admin config page, you'll see a button **"Open Frontend in Theme Editor Mode"**
-   - Click it, or copy the URL shown below the button (includes access token)
-   - The URL format: `https://your-store.com/?breeze_theme_editor_access_token=YOUR_TOKEN`
+2. **Open Theme Editor**:
+   - Go to **Swissup > Breeze > Theme Editor** in the admin menu
+   - The storefront opens in a preview frame next to the settings panel
+   - Pick the store view in the toolbar scope selector
 
 3. **Start Editing**:
-   - A theme editor panel will appear on the right side
+   - The settings panel is on the left side
    - Make changes, preview them live, and publish when ready
 
-> **Note**: Access tokens are valid for 3 hours and are regenerated automatically.
+> **Note**: store views on their own domain are supported since version 1.1.0 — see [Store Views on Their Own Domain](#store-views-on-their-own-domain).
+
+## Store Views on Their Own Domain
+
+Since version 1.1.0, Theme Editor works for store views served from a different
+domain than Magento Admin (for example, admin on `store.example.com` and a
+second brand on `other-brand.com`). Open the editor as usual and pick the store
+view in the scope selector.
+
+> **Note**: if your web server, CDN or firewall adds its own rule that stops
+> pages from being shown inside another page (`X-Frame-Options` or
+> `Content-Security-Policy: frame-ancestors`), allow your admin address in it,
+> otherwise the preview stays blank. Magento's own setting is handled
+> automatically.
 
 ### For Theme Developers
 

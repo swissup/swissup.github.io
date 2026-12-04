@@ -77,7 +77,7 @@ your-theme/
 ### Step 3: Test
 
 1. Clear Magento cache: `bin/magento cache:clean`
-2. Open frontend with `?breeze_theme_editor=1`
+2. Open **Swissup > Breeze > Theme Editor** in Magento Admin
 3. Your settings should appear in the panel
 
 ---
@@ -3044,8 +3044,8 @@ This example shows a full `settings.json` with color palette, multiple field typ
 
 1. Create `settings.json`
 2. Clear cache: `bin/magento cache:clean`
-3. Open frontend with `?breeze_theme_editor=1`
-4. Check panel on right side
+3. Open **Swissup > Breeze > Theme Editor** in Magento Admin
+4. Check the panel on the left side
 
 ### Where are values stored?
 

@@ -13,19 +13,16 @@ Navigate to **Stores > Configuration > Swissup > Breeze Theme Editor**.
 
 Option | Description
 -------|------------
-**Enable Theme Editor** | Enable or disable Breeze Theme Editor. When disabled, the editor panel will not be accessible from the frontend.
+**Enable Theme Editor** | Output the values published in Theme Editor on the storefront of this scope. When disabled, the storefront ignores Theme Editor values.
+**GraphQL Authorization Header** | HTTP header the admin editor uses to send its Bearer token to GraphQL. Default: `Authorization`. Change it only for sites behind HTTP Basic Auth.
 
 ## Accessing the Theme Editor
 
-Once enabled, a button **"Open Frontend in Theme Editor Mode"** appears on the same configuration page.
+Open **Swissup > Breeze > Theme Editor** in the admin menu. Access is controlled by the admin role resources under **Breeze Theme Editor** (view, edit, publish, rollback).
 
-Click it to open the storefront with the editor panel loaded. The URL contains a time-limited access token (valid for **3 hours**).
-
-You can also copy the token URL manually and share it with a colleague — no admin credentials required to use the editor once you have the link.
-
-> **Note**: Access tokens are regenerated automatically each time you visit the configuration page.
+> **Note**: store views on their own domain are supported since version 1.1.0. See [Store Views on Their Own Domain](../#store-views-on-their-own-domain).
 
 ##### See also
 
-- [User Guide](../user-guide/) — how to use Theme Editor on the frontend
+- [User Guide](../user-guide/) — how to use Theme Editor
 - [Back to docs homepage](../)
