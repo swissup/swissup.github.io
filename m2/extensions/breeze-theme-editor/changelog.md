@@ -8,6 +8,17 @@ category: Breeze Theme Editor
 
 # Changelog
 
+### Version 1.1.0
+
+> Dec 4, 2026
+
+ - Theme Editor now works for store views that use their own domain, for example a second brand on its own website. Before, the settings panel stayed empty for such store views.
+ - Live preview of settings that change page content, not only colors, also works for store views on their own domain.
+ - Colors written in the modern `oklch()` format are now accepted in color palettes, color settings, presets and imports.
+ - Fixed font palette choices not appearing on the storefront after publishing.
+
+**Please note:** if your web server, CDN or firewall adds its own rule that stops pages from being shown inside another page (`X-Frame-Options`), allow your admin address in it, otherwise the preview stays blank. Magento's own setting is handled automatically.
+
 ### Version 1.0.18
 
 > Oct 28, 2026
