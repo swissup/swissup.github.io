@@ -9,6 +9,23 @@ category: Breeze Content Builder
 
 ## Breeze Content Builder
 
+### 1.3.2
+
+ -  Content Builder now works for store views that use their own domain, and its preview shows your unpublished Theme Editor changes. Requires Breeze Theme Editor 1.1.0.
+
+### 1.3.1
+
+ -  Component height now accepts CSS functions such as `calc()` and `min()`
+ -  The Slider keeps showing the current slide while you edit it
+
+### 1.3.0
+
+ -  New Slider component
+ -  Products component: carousel arrows, dots and endless loop
+ -  Row: minimum height setting
+ -  Publishing, rolling back or switching Content Builder on and off now refreshes cached pages, including Varnish
+ -  Security: Medium — improved protection of editor actions and of icons added to components
+
 ### 1.2.11
 
  -  YouTube and Vimeo embeds no longer rely on Magento_ProductVideo or Magento_PageBuilder for their Content Security Policy: Content Builder whitelists `www.youtube-nocookie.com`, `www.youtube.com`, `player.vimeo.com` and `i.ytimg.com` itself, so videos keep playing when those modules are disabled
