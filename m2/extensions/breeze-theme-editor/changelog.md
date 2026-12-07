@@ -8,6 +8,25 @@ category: Breeze Theme Editor
 
 # Changelog
 
+### Version 1.2.0
+
+> Dec 7, 2026
+
+ - Theme developers can now give an on/off switch its own two values, for example "hidden" and "visible", instead of only on and off.
+ - Security: Medium — changes that go live on your storefront now always require the "Publish Changes" permission.
+ - Security: Medium — improved protection of the admin access key the editor uses; it is no longer kept in the browser after you leave the editor.
+ - Security: Medium — unpublished preview values can no longer reach your visitors through cached parts of a page, and preview access ends as soon as an admin loses editor access.
+ - Security: Low — values entered in the editor are now checked the same way when saving, importing and previewing.
+ - Security: Low — publication history no longer shows admins' email addresses.
+ - Security: Low — the developer test page is no longer available on live stores, and test files are no longer part of the package.
+ - Each admin now previews only their own unpublished changes, not those of other admins.
+ - Child themes: settings inherited from the parent theme now work in import and live preview, and show the parent theme's default when nothing is saved.
+ - The editor now warns when the preview loses its connection after a slow page load, instead of silently ignoring your changes.
+ - Preview pages keep all of your store's security headers when the store sends more than one.
+ - Live preview keeps working when a JavaScript optimizer rebuilds the page's script tags.
+
+**Please note:** values for settings that the theme does not define, or that do not match the setting's type, are no longer saved. The editor itself is not affected; this only matters for direct API integrations.
+
 ### Version 1.1.0
 
 > Dec 4, 2026
