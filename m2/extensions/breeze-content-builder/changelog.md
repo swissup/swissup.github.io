@@ -197,6 +197,11 @@ category: Breeze Content Builder
 
 ## Breeze Layout Builder
 
+### 1.3.5
+
+ -  Fixed: product and category pages picked in the editor now open on the store view you are editing, not on the default one, and the list shows only the products and categories of that store view
+ -  If a product or category search in the editor fails, it now says why instead of showing "No results found"
+
 ### 1.3.4
 
  -  Layout Builder now works for store views that use their own domain. Requires Breeze Theme Editor 1.1.0 and Breeze Content Builder 1.3.2.
