@@ -8,6 +8,12 @@ category: Breeze Theme Editor
 
 # Changelog
 
+### Version 1.2.1
+
+> Dec 8, 2026
+
+ - Fixed the editor sometimes saving changes to a different store view or website than the one shown in the preview. When you open the editor on a store view, the settings panel now follows that store view instead of the scope you used last time, and keeps your choice after a page reload.
+
 ### Version 1.2.0
 
 > Dec 7, 2026
