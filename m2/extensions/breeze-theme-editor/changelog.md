@@ -8,6 +8,13 @@ category: Breeze Theme Editor
 
 # Changelog
 
+### Version 1.3.0
+
+> Dec 9, 2026
+
+ - The editor preview keeps working in a browser tab you leave open all day. Before, after about 8 hours, opening another page in the preview or in Content Builder / Layout Builder showed the "not connected" notice until you reopened the editor.
+ - Security: Low — the preview's private access key no longer stays in the address of preview pages, so analytics and visitor-recording tools on your storefront do not collect it.
+
 ### Version 1.2.1
 
 > Dec 8, 2026
