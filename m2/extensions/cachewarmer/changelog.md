@@ -8,6 +8,22 @@ category: Cachewarmer
 
 # Changelog
 
+### Version 1.0.43
+
+> Dec 9, 2026
+
+ - Security: Medium — your store's Basic Auth credentials are no longer sent on when a warm-up request is redirected to another domain.
+ - Security: Low — debug output no longer prints your stored Basic Auth password.
+ - Security: Low — the Basic Auth password no longer has to be typed on the command line, where it stayed visible in the server's process list and shell history.
+ - The warm-up command now stops with a clear message instead of quietly running without the credentials you asked it to use. Previously a scheduled run could report success while every page behind Basic Auth was refused.
+ - A single unreachable page no longer stops the whole warm-up run.
+ - Pages that answer with an error or a redirect are no longer counted as warmed, so the run summary reflects how much of your store was really warmed. Pages that legitimately answer "not found" are counted again.
+ - Very slow pages now count towards the slow-page limit instead of holding the run up.
+ - The page load statistics log is now cleaned reliably whatever the Lifetime setting, and an out-of-range Lifetime no longer makes the cleanup fail on every cron run.
+ - The cache warmer screens in the admin are faster and no longer disturb the page they are shown on.
+
+**Upgrade note:** run `composer update`, then `bin/magento setup:upgrade` and `bin/magento setup:di:compile` after installing — this version raises the minimum HTTP client version, adds a database index and changes several internal signatures.
+
 ### Version 1.0.42
 
 > Oct 8, 2026
