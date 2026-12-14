@@ -8,6 +8,20 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.11.0
+
+> December 14, 2026
+
+ -  **Please note: PHP 8.2 or newer is now required.** Breeze AI now uses version 0.22 of the OpenAI library, which closes a security advisory. Current versions of Composer refuse to install the older library, so on them the module could not be installed or updated. Stores on PHP 8.1 stay on 1.10.1.
+ -  **An OpenAI account with no credit left is reported as a billing problem.** It used to show as "Rate limit exceeded, try again later", and bulk runs kept retrying. Now the message tells you to check billing on your OpenAI account, and nothing is retried.
+ -  **Every card from the design makes it onto the page, in the design's layout.** Cards the AI left out, or replaced with a list of random catalog products, are now added as picture banners in the same rows and columns as the design. A product list shows as many products as the design does.
+ -  **Banner text stays readable.** Text over a light picture is shown in a way that can be read, and text the design places under a picture is placed under it rather than on top of it.
+ -  **Sections match the design's size.** Sections that run edge to edge in the design stay full width, section heights follow the design more closely, and a headline no longer shows a stray line-break code.
+ -  **Icons come from the design or are left out, never broken.** An empty corner of a card is no longer used as an icon, cards in one row get matching icons or none, and a broken icon no longer leaves an empty gap above its heading.
+ -  **Fewer wrong pictures.** A card's plain background is no longer cut out as its picture, and a card that is only a picture keeps the title and text the design shows on it. When the image service cannot be reached, removing text from a picture is tried again instead of leaving the design's text in it.
+ -  When the design shows only one tab of a tab panel, the build names the tabs it left empty instead of reporting a miscount.
+ -  Works best with Breeze Content Builder 1.3.0 or newer.
+
 ### Version 1.10.1
 
 > November 5, 2026
