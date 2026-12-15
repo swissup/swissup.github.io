@@ -8,6 +8,12 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.11.2
+
+> December 15, 2026
+
+ -  Internal improvements, no visible changes.
+
 ### Version 1.11.1
 
 > December 14, 2026
