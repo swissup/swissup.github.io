@@ -7,6 +7,20 @@ category: Ajax Layered Navigation
 
 # Changelog
 
+### Version 1.8.0
+
+> December 15, 2026
+
+ - **Faster filtering in large categories**: pages with filters now load quicker and use less server memory, especially in categories and search results with thousands of products. Nothing changes in how your filters look.
+ - **Correct price slider range**: when a category also had a weight or another number filter, the price slider could show that filter's range instead of your product prices. The slider now always shows the real price range.
+ - **Number filters work in large categories**: filters for values such as weight could show no products, or not narrow the list at all, in big categories. They now show exactly the matching products, with correct counts in the other filters.
+ - **Correct counts on the search results page**: the numbers next to the "In Stock", "On Sale", "New" and rating options could count products that were not in the search results. They now match what your customers see after clicking.
+ - **Help tooltip changes show up right away**: after you edit a filter's help text, your storefront shows the new text immediately instead of up to an hour later.
+ - **Filtering works reliably behind Varnish**: with Varnish or the Breeze theme, a filtered page could sometimes be served from cache in the wrong form. Filtered pages and their AJAX updates are now cached separately.
+ - **The "all products" page answers only its own address**: other pages whose address started with the same words opened the all-products listing instead of their own page or a "page not found".
+ - Security: Low — improved validation of filter parameters.
+ - **Please note:** the storefront scripts of the filters were reorganised. If your theme overrides this module's JavaScript, check your filters after the update.
+
 ### Version 1.7.0
 
 > November 26, 2026
