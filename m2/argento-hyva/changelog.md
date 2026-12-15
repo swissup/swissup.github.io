@@ -11,20 +11,17 @@ category: Argento Hyvä
 
 > December 15, 2026
 
- - **Ajax Layered Navigation** is now included, with Hyvä support: filters in a slideout on phones, price slider, swatches, infinite scroll
  - **Hyvä 1.5.5 and 1.5.7 fixes** are brought into the Chic and Stripes themes
 
 **Themes**
 
 - _ArgentoHyva Chic Theme_ — 1.4.3 (was 1.4.1)
     + Brought in the Hyvä 1.5.5 and 1.5.7 fixes, Share and Email to a Friend buttons are styled like wishlist and compare
-    + Styled Ajax Layered Navigation filters, on phones they open with a "Shop By" button in the toolbar
     + Page, header, text, headings and product tabs can be styled in Breeze Theme Editor
     + Product info card: padding setting, card background behind "Show more"
     + RTL: the account menu opens from the right side
 - _ArgentoHyva Stripes Theme_ — 1.2.3 (was 1.2.1)
     + Brought in the Hyvä 1.5.5 and 1.5.7 fixes, Share and Email to a Friend buttons are styled like wishlist and compare
-    + Styled Ajax Layered Navigation filters, "Expand All Filters by Default" is supported
     + "Customize and Add to Cart" opens the bundle options
     + The page stays in place when a product card opens on hover in product sliders
     + Fixed the Email to a Friend page
@@ -32,17 +29,8 @@ category: Argento Hyvä
     + Image sizes follow the values set in Breeze Theme Editor, e.g. the product grid columns
     + Sizes wider than the original image are left out of the srcset
 
-**Hyva Extensions Updates**
-
-- [Hyva Ajax Layered Navigation](/m2/extensions/ajaxlayerednavigation/) — 1.0.0 (new)
-    + Filters in a slideout, multiple apply on phones and for swatches
-    + Price slider with skins and labels, price ranges
-    + Swatches with Hyvä's tooltips, counts on hover
-    + Infinite scroll with "Load Previous Page", filters keep their state after an update
-
 **Extensions Updates**
 
-- [Ajax Layered Navigation](/m2/extensions/ajaxlayerednavigation/) — 1.8.0 (new)
 - [Breeze Content Builder](/m2/extensions/breeze-content-builder/) — 1.3.3 (was 1.3.1)
     + Theme Editor preview works cross-origin
     + Fixed empty inputs in the properties panel in Magento before 2.4.8
