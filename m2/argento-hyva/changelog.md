@@ -7,6 +7,78 @@ category: Argento Hyvä
 
 # Argento Hyva Changelog
 
+### Version 1.3.12
+
+> December 15, 2026
+
+ - **Ajax Layered Navigation** is now included, with Hyvä support: filters in a slideout on phones, price slider, swatches, infinite scroll
+ - **Hyvä 1.5.5 and 1.5.7 fixes** are brought into the Chic and Stripes themes
+
+**Themes**
+
+- _ArgentoHyva Chic Theme_ — 1.4.3 (was 1.4.1)
+    + Brought in the Hyvä 1.5.5 and 1.5.7 fixes, Share and Email to a Friend buttons are styled like wishlist and compare
+    + Styled Ajax Layered Navigation filters, on phones they open with a "Shop By" button in the toolbar
+    + Page, header, text, headings and product tabs can be styled in Breeze Theme Editor
+    + Product info card: padding setting, card background behind "Show more"
+    + RTL: the account menu opens from the right side
+- _ArgentoHyva Stripes Theme_ — 1.2.3 (was 1.2.1)
+    + Brought in the Hyvä 1.5.5 and 1.5.7 fixes, Share and Email to a Friend buttons are styled like wishlist and compare
+    + Styled Ajax Layered Navigation filters, "Expand All Filters by Default" is supported
+    + "Customize and Add to Cart" opens the bundle options
+    + The page stays in place when a product card opens on hover in product sliders
+    + Fixed the Email to a Friend page
+- _Argento Hyvä core module_ — 1.2.6 (was 1.2.5)
+    + Image sizes follow the values set in Breeze Theme Editor, e.g. the product grid columns
+    + Sizes wider than the original image are left out of the srcset
+
+**Hyva Extensions Updates**
+
+- [Hyva Ajax Layered Navigation](/m2/extensions/ajaxlayerednavigation/) — 1.0.0 (new)
+    + Filters in a slideout, multiple apply on phones and for swatches
+    + Price slider with skins and labels, price ranges
+    + Swatches with Hyvä's tooltips, counts on hover
+    + Infinite scroll with "Load Previous Page", filters keep their state after an update
+
+**Extensions Updates**
+
+- [Ajax Layered Navigation](/m2/extensions/ajaxlayerednavigation/) — 1.8.0 (new)
+- [Breeze Content Builder](/m2/extensions/breeze-content-builder/) — 1.3.3 (was 1.3.1)
+    + Theme Editor preview works cross-origin
+    + Fixed empty inputs in the properties panel in Magento before 2.4.8
+- [SEO XML Sitemap](/m2/extensions/seo-xml-sitemap/) — 1.2.1 (was 1.2.0)
+    + Fixed sitemap generation with newer Mirasvit Knowledge Base versions
+
+### Version 1.3.11
+
+> November 30, 2026
+
+**Themes**
+
+- _ArgentoHyva Chic Theme_ — 1.4.1 (was 1.4.0)
+    + Home page hero slider uses Easy Slide
+    + Sharper product gallery images: srcset sizes match the screens the image is shown on
+- _ArgentoHyva Stripes Theme_ — 1.2.1 (was 1.2.0)
+    + Grid images are sized by the columns set in Breeze Theme Editor
+    + Category image is shown under the title, as wide as the main column
+    + Fixed product card layout on hover, in sliders and on narrow screens
+
+**Hyva Extensions Updates**
+
+- [Hyva Content Builder](/m2/extensions/breeze-content-builder/) — 1.1.1 (was 1.1.0)
+    + Product card scripts are added in cached content, for widgets too
+- [Hyva Highlight](/m2/extensions/highlight/) — 1.1.8 (was 1.1.7)
+    + Fixed widget template in the block cache key
+- [Hyva Navigation Pro](/m2/extensions/navigationpro/) — 1.0.1 (was 1.0.0)
+    + Header toggle for slideout menus, the menu switches at 768px as the Hyvä header does
+
+**Extensions Updates**
+
+- [AskIt](/m2/extensions/askit/) — 1.14.29 (was 1.14.28)
+    + Security fixes
+    + Fixed the captcha on the question form and in several answer forms on one page
+    + On CMS and category pages the question list loads right after the page
+
 ### Version 1.3.10
 
 > November 26, 2026

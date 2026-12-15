@@ -7,7 +7,7 @@ category: Argento Hyvä Stripes
 
 # ArgentoHyva Stripes
 
-{% include gallery.html images=site.data.gallery.m2.argento-breeze.stripes.index class="phone-up-1 tablet-up-3 photoswipe scroll" %}
+{% include gallery.html images=site.data.gallery.m2.argento-hyva.stripes.index class="phone-up-1 tablet-up-3 photoswipe scroll" %}
 
 ### Contents
 

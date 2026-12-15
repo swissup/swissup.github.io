@@ -1126,3 +1126,16 @@ category: Ajax Layered Navigation
  -  [Configuration](../#configuration)
  -  [Use cases](../#use-cases)
  -  [Back to Main Page](../)
+
+## Hyvä Compatibility {#hyva}
+
+Changes in the [`swissup/hyva-ajaxlayerednavigation`](/m2/extensions/ajaxlayerednavigation/installation/hyva/) module.
+
+### Version 1.0.0
+
+> December 11, 2026
+
+ -  Initial release: filters, active filters and the toolbar of category and search pages work without page reloads on Hyvä themes.
+ -  Filters with checkboxes, swatches with Hyvä tooltips, categories, rating, price slider with inputs and skins, price ranges, search in option lists.
+ -  Multiple apply, infinite scroll with "Load Previous Page", sticky and slideout filters, the filters block on phones.
+ -  Filters keep their state after an update and can all be expanded by default.

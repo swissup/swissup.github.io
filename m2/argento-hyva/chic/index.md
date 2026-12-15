@@ -7,7 +7,7 @@ category: Argento Hyvä Chic
 
 # ArgentoHyva Chic
 
-{% include gallery.html images=site.data.gallery.m2.argento-breeze.chic.index class="phone-up-1 tablet-up-3 photoswipe scroll" %}
+{% include gallery.html images=site.data.gallery.m2.argento-hyva.chic.index class="phone-up-1 tablet-up-3 photoswipe scroll" %}
 
 ### Contents
 

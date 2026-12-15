@@ -10,7 +10,7 @@ exclude_from_search: true
 
 {% include installation/m2/composer.html package="swissup/ajaxlayerednavigation" %}
 
-[Configuration](/m2/extensions/ajaxpro/#configuration/).
+[Configuration](/m2/extensions/ajaxlayerednavigation/configuration/).
 
 {% include installation/m2/composer-update.html package="swissup/ajaxlayerednavigation" %}
 
