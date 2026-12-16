@@ -21,13 +21,13 @@ Today Google recommends using JSON-LD for structured data whenever possible ([so
 
 Our module does exactly that. It presents structured data using the JSON-LD format instead of the microdata format. But this is not all. Our module allows you to include addtional information in structured data. Below is the full list of structured data the module adds to pages:
 
- -  Product data (SKU, price, currency, availability and reviews' rating)
- -  [Information about your organization](configuration/#organization) with [social links](configuration/#social-links).
- -  [Website](configuration/#website) info with sitelinks searchbox.
+ -  Product data (SKU, price, currency, availability, reviews' rating, shipping details, return policy and [additional properties](configuration/#additional-property)).
+ -  [Information about your organization](organizations/): logo, contacts, addresses, social profiles, opening hours, return policies and legal identifiers.
+ -  [Website](configuration/#website) name.
  -  Breadcrumbs trail.
  -  FAQ list (via widget).
 
-To test structured data at any page of your store you can use [Google Rich Snippets testing tool](https://developers.google.com/structured-data/testing-tool/).
+To test structured data at any page of your store you can use [Google Rich Results Test](https://search.google.com/test/rich-results).
 
 Please remember that only Google (❗) decides what to show. The testing tool may show that everything is perfect, but this maybe still not be enough for Google. Poorly written or keyword stuffed content, low quality inbound links pointing to your site, not mobile-friendly design, and slow loading time can affect your presence in search results.
 
@@ -43,7 +43,9 @@ Please check the troubleshooting page to get answers for the most common questio
 
 1. [Installation](installation/)
 2. [Configuration](configuration/)
-3. [Widgets](widgets/):
+3. [Organizations](organizations/)
+4. [Additional Property Modifiers](modifiers/)
+5. [Widgets](widgets/):
     -  [FAQ](widgets/faq/)
-4. [Troubleshooting](troubleshooting/)
-5. [Changelog](changelog/)
+6. [Troubleshooting](troubleshooting/)
+7. [Changelog](changelog/)

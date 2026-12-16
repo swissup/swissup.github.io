@@ -52,4 +52,6 @@ It is optional field used by Google for merchant listing experiences. Module has
 
 #### Missing field "hasMerchantReturnPolicy"
 
-It is optional field used by Google for merchant listing experiences. Module has subsection ["Merchant Return Policy"](../configuration/#merchant-return-policy) in "Product structured data" in stores configuration. Here you can choose return policy your store has and set country(ies) this policy applicable for.
+It is optional field used by Google for merchant listing experiences. Add a return policy to your [organization profile](../organizations/#return-policies). Google applies the organization return policy to all products, so this warning in product offers doesn't need a fix.
+
+If you want offers to include the policy anyway, select *Copy organization policy to offers* in ["Merchant Return Policy"](../configuration/#merchant-return-policy) subsection of "Product structured data" in stores configuration.

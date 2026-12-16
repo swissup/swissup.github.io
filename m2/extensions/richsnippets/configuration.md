@@ -40,19 +40,27 @@ Structured data for product contains a lot of information.
 
 With option `Structured Data` you can configurate basic data snippets. Such as  name, sku, mpn (gtin8, gtin13, gtin14, isbn). Just set data property name as select related product attribute for it.
 
+Values of attributes with HTML content are output as plain text: the module removes HTML tags and decodes HTML entities.
+
 Google highly appreciate product with customer reviews. Option "Add review data" includes data from Magento. Some times third-party modules provide data snippets about reviews for Google. Then turn off this option to avoid conflicts.
 
 Option "Add availablity data" includes information about product stock status in product data snippet.
 
 #### Image
 
-![Product structured data settings. Image.](/images/m2/rich-snippets/config-product-image.png)
+![Product structured data settings. Image.](/images/m2/rich-snippets/config-product-image-v2.png)
 
 In `Image identifier` dropdown you can choose identifier to set width and height of the product image for product snippet. The dropdown has list of all media identifiers with type "image" in your storefront theme. Value in the brackets is width and height. When there are no brackets then original image sizes are used.
 
 Identifiers defined in `view.xml` file. More details about the file you can find in [Magento docs](https://developer.adobe.com/commerce/frontend-core/guide/themes/configure/#configure-image-properties).
 
 You can create custom theme and add new image identifier in its `view.xml` with own sizes. Eventhough we recommend to use one of default.
+
+By default, the module uses `product_page_image_large` identifier, so Google gets a large product image.
+
+The same image is output as `primaryImageOfPage` of the product page (`mainEntityOfPage` property). It tells search engines which image represents the page. Products without their own image don't get this property.
+
+`Use for Open Graph image` - select **Yes** (default) to output the same image in `og:image` meta tag on product page. Social networks and messengers then show the same large image as search engines. Select **No** to keep Magento's `og:image`, which uses small `product_base_image`.
 
 #### Price valid
 
@@ -88,37 +96,52 @@ Keep in mind, you don't need to specify here all possible shippings cases. Figur
 
 #### Merchant Return Policy
 
-![Product structured data settings. Merchant return policy.](/images/m2/rich-snippets/config-product-return-policy.png)
+![Product structured data settings. Merchant return policy.](/images/m2/rich-snippets/config-product-return-policy-v2.png)
 
-Settings in this section adds data to product data snippet that Google uses in merchant listings. Use the following properties to make your merchant listing eligible to show return policy information, including return fees and the window of time to return a product.
+Return policies are managed in [organization profiles](../organizations/#return-policies). Google applies the organization return policy to all products of the store, so product offers don't have to repeat it.
 
-"Country that the return policy applies to" can be a single country or comma-separated list of countries. Use the two-letter [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) alpha-2 country code formatting. You can specify up to 50 countries (limitation from Google).
+`Return Policy in Product Offers` controls the `hasMerchantReturnPolicy` property of product offers:
 
-"Policy category" sets return policy:
-  - Number of days to return a product (finite return window) - with option "Days from delivery return is possible" sets return window.
-  - Unlimited time to return a product (unlimited window) - customer can return product any time he/she wants.
-  - Returns aren't permitted - no returns for product.
+  - *Use organization policy* (default) - offers don't include the policy. Google takes it from the Organization snippet.
+  - *Copy organization policy to offers* - every offer includes the organization policy as well.
+  - *Don't output* - offers don't include any return policy.
 
-When return allowed you have to tell what "Return Method" to use.  Is it free? Or customer has to pay additionally for shipping back.
+To set a different policy for some products, map product attributes to `hasMerchantReturnPolicy` properties in the `Structured data` option. Such attributes override the organization policy for a product in any mode except *Don't output*.
+
+#### Additional Property
+
+![Product structured data settings. Additional property.](/images/m2/rich-snippets/config-product-additional-property.png)
+
+`additionalProperty` describes product characteristics that have no dedicated property in Schema.org vocabulary: material, size details, compatibility and so on. Every row of `Properties` adds a `PropertyValue` to the product snippet:
+
+  - `Name` - name of the characteristic, such as `material`.
+  - `Property ID` - optional identifier of the characteristic. It's output as `propertyID`.
+  - `Product Attribute` - attribute the value is taken from.
+  - `Modifiers` - transformations applied to the attribute value: remove HTML, truncate, skip empty values and others. Add modifiers in this column and drag them to change their order. Read more about [modifiers](../modifiers/).
 
 ### Organization
 
-![Organization settings](/images/m2/rich-snippets/config-organization-v2.png)
+![Organization settings](/images/m2/rich-snippets/config-organization-v3.png)
 
-Fill out the fields to show the full information about your store at search result page or maps.
+The module adds the Organization snippet to the home page.
 
-We recommend to use this section when you have real store. The store customers can visit or pick-up their orders. You can set your store opening hours, phone number and address.
+`Organization Profile` selects data for the snippet in the current scope:
 
-### Social links
+  - *Use Store Information* (default) - the snippet is built from *General > Store Information*: store name, phone, VAT number and address.
+  - an organization profile - the snippet is built from the profile.
 
-![Social links settings](/images/m2/rich-snippets/config-social.png)
+Organization profiles are managed at *Swissup > SEO Suite > Organizations*. You can also assign a profile to store views right in the profile form. Read more about [organizations](../organizations/).
 
-Social links snippets will help you to boost click-through rate for your shared URLs, get more traffic from social networks and increase a social media followers base. We do recommend you to implement rich snippets for social media.
+> Social links are now part of organization profiles. Old *Organization* and *Social Links* settings are moved into profiles when you upgrade the module.
 
 ### Website
 
-![website settings](/images/m2/rich-snippets/config-website.png)
+![website settings](/images/m2/rich-snippets/config-website-v2.png)
 
+WebSite structured data tells Google the name of your site. Google shows it in search results.
 
+  - `Site Name` - organization name or store name is used when empty.
+  - `Site Alternate Name` - another name Google may show for the site, such as an abbreviation.
+  - `Site Url` - store base URL is used when empty.
 
-
+WebSite snippet references the Organization snippet as its publisher.

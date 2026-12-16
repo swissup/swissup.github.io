@@ -8,6 +8,61 @@ category: Rich Snippets
 
 # Changelog
 
+### Version 1.9.0
+
+> December 17, 2026
+
+ -  Organization snippet is managed in organization profiles at
+    *Swissup > SEO Suite > Organizations* instead of module configuration.
+    Old organization and social links settings are moved into profiles on
+    upgrade. [Read more](../organizations/).
+ -  Store views without a profile build Organization snippet from Store
+    Information.
+ -  New Organization properties: logo, alternate and legal name,
+    description, contact points, additional addresses, VAT and tax ID,
+    ISO 6523 identifier, NAICS, GLN, founding date and number of employees.
+ -  Many organization types, including Online Store and Local Business types.
+ -  Return policies are defined in organization profiles. New
+    "Return Policy in Product Offers" option controls whether product offers
+    include them.
+ -  Structured data preview and validation in the organization profile form.
+ -  Organization, WebSite and Product snippets are linked via Organization `@id`.
+ -  Added "Site Alternate Name" option to Website settings.
+ -  Product snippet uses large product image (`product_page_image_large`) by
+    default and points to it with `mainEntityOfPage.primaryImageOfPage`.
+ -  The same image is output in `og:image` meta tag on product page. New
+    "Use for Open Graph image" option turns it off.
+
+### Version 1.8.8
+
+> November 10, 2026
+
+ -  Product attributes with HTML content are output as plain text.
+ -  Destination postcode and region are passed to shipping rate request
+    for shippingDetails.
+ -  Support for "Customer arranges and pays for return shipping"
+    (ReturnFeesCustomerResponsibility) in merchant return policy.
+
+### Version 1.8.7
+
+> November 6, 2026
+
+ -  HTML entities are decoded in product attribute values.
+ -  Removed `http://schema.org` review microdata when JSON-LD format is used.
+
+### Version 1.8.6
+
+> October 8, 2026
+
+ -  Security: escape `<` and `>` in JSON-LD output.
+
+### Version 1.8.5
+
+> August 15, 2026
+
+ -  Additional Property: added "Property ID" field output as `propertyID`.
+ -  Prices in Offers are formatted with the store price precision.
+
 ### Version 1.8.4
 
 > June 9, 2026
@@ -23,6 +78,15 @@ category: Rich Snippets
 > May 15, 2026
 
  -  PHP 8.5 compatibility.
+
+### Version 1.8.0
+
+> April 21, 2026
+
+ -  Added [Additional Property](../configuration/#additional-property)
+    support for product structured data with visual
+    [modifier](../modifiers/) builder.
+ -  Breeze: fixed breadcrumbs not working when JS merge is enabled.
 
 ### Version 1.7.18
 
