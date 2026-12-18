@@ -8,6 +8,16 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.12.0
+
+> December 18, 2026
+
+ -  **A new AI chat panel in the page editor.** The panel waits, collapsed, at the side of the Content Builder editor and opens from the "AI Chat" button. Attach a screenshot of a design, and the AI shows its plan as a card in the conversation: untick the sections you don't need, then build.
+ -  **See what was built, and undo it in one click.** After a build, the panel lists the sections it added and the notes worth a look, each under the section it is about, with a link to that section on the page. **Undo build** puts the page back as it was before the build.
+ -  **No build on a page with Content Builder turned off.** Such a build used to be charged and then lost, while the panel said it had been added. Now the panel asks you to turn Content Builder on first, and sends nothing.
+ -  **Works alongside Mage-OS AEO.** When Mage-OS AEO is set to serve the `/llms.txt` file for a store view, Breeze AI now leaves that file to it. A message in the admin names those store views and the setting to switch off to get Breeze AI's file back.
+ -  **Please note:** after updating, run `bin/magento setup:di:compile`.
+
 ### Version 1.11.2
 
 > December 15, 2026
