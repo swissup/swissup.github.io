@@ -8,6 +8,16 @@ category: Breeze Theme Editor
 
 # Changelog
 
+### Version 1.3.1
+
+> Dec 18, 2026
+
+ - Fixed saving colors with transparency, colors picked from the theme palette, and font roles. Before, saving such a change showed an "Invalid color format" error and nothing was saved, so the change was visible in the editor preview but never reached your storefront.
+ - Semi-transparent colors now look the same on your storefront as in the editor preview.
+ - After a page reload, the editor no longer marks colors you did not touch as changed.
+ - The color swatch of a background setting is no longer empty after switching between a gradient and a solid color.
+ - "Reset published modifications to defaults" now takes effect on your storefront right away. Before, the old look could stay for up to a day unless the cache was cleared.
+
 ### Version 1.3.0
 
 > Dec 9, 2026
