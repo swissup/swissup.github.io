@@ -8,6 +8,34 @@ category: Abandoned Cart
 
 # Changelog
 
+### Version 1.2.2
+
+> December 18, 2026
+
+ -  Added [Revenue Recovery dashboard](../backend/dashboard/): abandoned carts, recoverable value, recovered orders and revenue, recovery rate compared with the previous period, charts, recovery funnel, opportunities and results of every reminder rule
+ -  Added Revenue Recovery widget on the Magento admin dashboard. It can be disabled in _Stores > Configuration > Swissup > Abandoned Carts > Admin Dashboard_
+ -  Added toolbar on all module pages with store and period filters
+ -  Abandoned Carts grid: tabs by reminder status (Recoverable, Recovered, Ordered without reminder), Reminder Status column, list of guest carts without email
+ -  History grid: tabs by status with "All sent"
+ -  Cart page lists its reminders with email preview, and the order placed from it
+ -  With [Checkout Doctor](/m2/extensions/checkout-doctor/) installed, the dashboard shows why checkouts were abandoned
+ -  Rewritten reminder emails: Friendly Reminder, Customer Assistance and Final Reminder, new Special Offer and Personal Assistance templates, improved administrator notification. See [email templates](../pre-defined-rules-and-templates/#email-templates)
+ -  Reminder emails show the coupon discount and use the currency the customer chose
+ -  The email button uses the [Mail Templates](/m2/extensions/email-templates/) design when it is set for the store
+ -  Special Offer template requires a coupon: a rule with it can't be saved without one
+ -  Emails are not sent for carts without products
+ -  New installations get three rules without coupons: 1 hour, 1 day and 3 days
+ -  Restore link works on repeated clicks, unsubscribe link works after the customer returned or ordered
+ -  Reminder history is kept for 180 days after Magento deletes the cart
+ -  New ACL resource for the dashboard: _Swissup > Abandoned Cart > Dashboard_
+ -  **Requires PHP 8.1 or later**
+
+### Version 1.2.1
+
+> July 13, 2026
+
+ -  Fixed error when saving a rule with no coupon price rule selected
+
 ### Version 1.2.0
 
 > Mar 25, 2026

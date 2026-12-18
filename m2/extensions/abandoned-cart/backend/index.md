@@ -8,6 +8,7 @@ category: Abandoned Cart
 
 # Backend Interfaces
 
+- [Revenue Recovery Dashboard](dashboard/)
 - [Abandoned Carts Grid](abandoned-carts-grid/)
 - [Abandoned Carts Rules](abandoned-cart-rules/)
      -  [Rules Grid](abandoned-cart-rules/#grid)

@@ -1,15 +1,15 @@
-- href: /images/m2/abandoned-cart/templates/one-hour.png
-  src: /images/m2/abandoned-cart/templates/small/one-hour.png
-  title: Abandoned Cart One Hour Template
-  w: 640
-  h: 1300
-- href: /images/m2/abandoned-cart/templates/one-day.png
-  src: /images/m2/abandoned-cart/templates/small/one-day.png
-  title: Abandoned Cart One Day Template
-  w: 640
-  h: 1369
-- href: /images/m2/abandoned-cart/templates/one-week.png
-  src: /images/m2/abandoned-cart/templates/small/one-week.png
-  title: Abandoned Cart One Week Template
-  w: 640
-  h: 1230
+- href: /images/m2/abandoned-cart/templates/friendly-reminder.webp
+  src: /images/m2/abandoned-cart/templates/small/friendly-reminder.webp
+  title: Friendly Reminder email
+  w: 600
+  h: 1005
+- href: /images/m2/abandoned-cart/templates/customer-assistance.webp
+  src: /images/m2/abandoned-cart/templates/small/customer-assistance.webp
+  title: Customer Assistance email
+  w: 600
+  h: 1011
+- href: /images/m2/abandoned-cart/templates/final-reminder.webp
+  src: /images/m2/abandoned-cart/templates/small/final-reminder.webp
+  title: Final Reminder email
+  w: 600
+  h: 985

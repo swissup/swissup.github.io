@@ -9,10 +9,30 @@ extension_id: abandonedcart
 
 # Abandoned Cart
 
-Abandoned shopping cart doesn’t mean “lost sales”. Using the Abandonment Cart
-module you will create reminders both for registered customers and guests.
-The extension comes with 3 pre-written email templates, extended email settings,
-flexible rules for sending well-timed email reminders and history interface.
+Abandoned shopping cart doesn’t mean “lost sales”. Abandoned Cart sends
+well-timed reminder emails to registered customers and guests, brings them back
+to their cart in one click, and shows how much revenue the reminders recover.
+
+ -  **Revenue Recovery dashboard**: abandoned carts, recoverable value, recovered
+    orders and revenue, recovery rate, compared with the previous period. Charts,
+    a recovery funnel, results of every reminder rule and the carts worth your
+    attention. Also as a widget on the Magento admin dashboard.
+ -  **Reminder rules**: send a reminder in minutes, hours or days after the cart
+    was abandoned, for chosen websites and customer groups, with cart conditions
+    and an optional discount coupon.
+ -  **Ready-to-use emails**: Friendly Reminder, Customer Assistance, Final
+    Reminder, Special Offer with a coupon and Personal Assistance. Emails list the
+    cart items and totals in the customer's currency, the coupon, a button back to
+    the cart and an unsubscribe link. Three rules (1 hour, 1 day, 3 days) are
+    created on installation.
+ -  **Guest emails**: captured on the checkout page and from the newsletter
+    subscription.
+ -  **Grids**: abandoned carts by reminder status (recoverable, recovered, ordered
+    without reminder) and the history of every reminder email, with store and
+    period filters.
+ -  **Approval and notifications**: emails can wait for approval, and the
+    administrator gets notified about pending ones.
+ -  **Checkout Doctor integration**: see why customers left the checkout.
 
 ### Screenshots
 
@@ -23,6 +43,7 @@ flexible rules for sending well-timed email reminders and history interface.
 - [Installation](installation/)
 - [Configuration](configuration/)
 - [Changelog](changelog/)
+- [Revenue Recovery Dashboard](backend/dashboard/)
 - [Abandoned Carts Grid](backend/abandoned-carts-grid/)
 - [Abandoned Carts Rules](backend/abandoned-cart-rules/)
      -  [Rules Grid](backend/abandoned-cart-rules/#grid)

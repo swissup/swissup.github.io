@@ -12,10 +12,14 @@ category: Abandoned Cart
 
 Abandoned Carts Rules grid is located at _Swissup > Abandoned Cart > Rules_.
 
-Right after installation, there will be
-[three pre-defined rules](/m2/extensions/abandoned-cart/pre-defined-rules-and-templates/).
+A new installation creates
+[three pre-defined rules](/m2/extensions/abandoned-cart/pre-defined-rules-and-templates/):
+Friendly Reminder, Customer Assistance and Final Reminder.
 
-![Abandoned Carts Rules](/images/m2/abandoned-cart/backend/rules-grid.png)
+![Abandoned Carts Rules](/images/m2/abandoned-cart/backend/rules-grid.webp)
+
+The results of every rule are shown in the Campaign Performance block of the
+[dashboard](../dashboard/#campaign-performance).
 
 ### Form
 
@@ -23,7 +27,7 @@ Click `Add New Rule` button to open rule edit page. It contains four sections.
 
 #### General
 
-![Rule Form General](/images/m2/abandoned-cart/backend/rule-form-general.png)
+![Rule Form General](/images/m2/abandoned-cart/backend/rule-form-general.webp)
 
 Field            | Description
 -----------------|------------------------------------------------------
@@ -41,7 +45,7 @@ Priority         | Rule sort order
 
 Field    | Description
 ---------|------------------------------------------------------
-Template | Select email template to use
+Template | Email template: Friendly Reminder, Customer Assistance, Final Reminder, Special Offer or Personal Assistance. See [email templates](/m2/extensions/abandoned-cart/pre-defined-rules-and-templates/#email-templates)
 Sender   | Select email sender
 
 #### Conditions
@@ -57,7 +61,10 @@ Configure conditions to limit the rule to specific carts.
 Field                    | Description
 -------------------------|------------------------------------------------------
 Shopping Cart Price Rule | Select shopping cart price rule which will be used to generate coupon with discount. Only rules with coupon *auto-generation* will be available here.
-Coupon Expires In        | Set the number of days the coupon is valid
+Coupon Expires In        | Set the number of days the coupon is valid. The email shows the expiration date
+
+The Special Offer template requires a coupon: a rule with this template can't
+be saved without a Shopping Cart Price Rule.
 
 Check Magento manual about creating cart price rule here:
 [Create a Cart Price Rule](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-create)

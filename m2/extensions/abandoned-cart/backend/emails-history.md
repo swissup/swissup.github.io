@@ -9,24 +9,35 @@ category: Abandoned Cart
 # Abandoned Emails History
 
 Abandoned Carts Emails History grid is located at _Swissup > Abandoned Cart > History_.
+It lists every reminder email with its rule, cart, customer email and status.
 
-Here you can see a list of abandoned carts emails with the following statuses:
+![Emails History Grid](/images/m2/abandoned-cart/backend/history-grid.webp)
 
- -  Pending - email won't be sent until approved
- -  Approved - email will be sent on the next cron iteration
- -  Sent - email was sent to customer
- -  Returned - customer clicked on the Checkout link from email
- -  Successful - customer placed an order
- -  Canceled - email send was cancelled
+The toolbar has the same **Scope** and **Period** filters as the
+[dashboard](../dashboard/#toolbar), plus **All time**.
 
-Available actions for history items:
+### Statuses and tabs
 
- -  Preview Email - check how email letter will look
- -  Send Email - manually send email
+ -  **Pending** - email won't be sent until approved
+ -  **Approved** - email will be sent on the next cron run
+ -  **Sent, no response** - email was sent, the customer didn't act on it yet
+ -  **Returned** - customer opened the cart with the link from the email
+ -  **Successful** - customer placed an order
+ -  **Canceled** - email won't be sent, e.g. the customer unsubscribed
 
-![Emails History Grid](/images/m2/abandoned-cart/backend/history-grid.png)
+Each status has a tab with the number of emails. **All sent** sums up Sent,
+Returned and Successful: its dropdown opens them one by one.
+
+### Actions
+
+ -  **Preview Email** - check how the email looks
+ -  **Send Email** - send the email now
+ -  Mass actions: **Change status** to Pending, Approved or Canceled, and **Delete**
+
+The history is kept for 180 days, even after Magento deletes the cart.
+A deleted cart is shown as a grey id without a link.
 
 ##### Next Up
 
- -  [Back to Home](/m2/extensions/abandoned-cart/)
+ -  [Abandoned Carts Rules](../abandoned-cart-rules/)
  -  [Back to Admin Interfaces](/m2/extensions/abandoned-cart/backend/)
