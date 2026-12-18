@@ -8,6 +8,18 @@ category: Abandoned Cart
 
 # Changelog
 
+### Version 1.2.3
+
+> December 18, 2026
+
+ -  Security improvements:
+     -  Customer, rule and cart price rule names are escaped in the Abandoned Carts, History and Rules grids
+     -  Email previews open in a sandboxed frame, scripts from email templates don't run in the admin
+     -  Cart page shows links to rules, email previews and orders only to admins allowed to open them
+     -  Send Email, Delete and mass actions accept POST requests only
+     -  Stricter check of the restore and unsubscribe link hash
+ -  Email from checkout and newsletter subscription is saved only to a guest cart, and only a valid email
+
 ### Version 1.2.2
 
 > December 18, 2026
