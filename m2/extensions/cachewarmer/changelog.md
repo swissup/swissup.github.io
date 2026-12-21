@@ -8,6 +8,12 @@ category: Cachewarmer
 
 # Changelog
 
+### Version 1.0.44
+
+> Dec 21, 2026
+
+ - The warm-up command now ends with an error when it had pages to warm and warmed none of them. Previously such a run still finished with "Done!", so a scheduled or post-deploy warm-up looked successful while every page was in fact left cold. A run with nothing to warm still finishes normally.
+
 ### Version 1.0.43
 
 > Dec 9, 2026
