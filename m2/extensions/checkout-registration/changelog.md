@@ -7,6 +7,14 @@ category: Checkout Registration
 
 # Changelog
 
+### Version 1.3.0
+
+> December 21, 2026
+
+ -  New account email is now sent by cron when "Asynchronous sending" of
+    sales emails is enabled, so order placement is faster now.
+    Respects "Limit per cron run" and "Maximum attempts" settings.
+
 ### Version 1.2.5
 
 > November 19, 2026

@@ -8,6 +8,14 @@ category: SubscribeAtCheckout
 
 # Changelog
 
+## Version 1.4.0
+
+> December 21, 2026
+
+ -  Newsletter subscription email for guests is now sent by cron when
+    "Asynchronous sending" of sales emails is enabled, so order placement is
+    faster now.
+
 ## Version 1.3.8
 
 > November 19, 2026
