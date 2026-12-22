@@ -8,6 +8,15 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.13.0
+
+> December 22, 2026
+
+ -  **Add one section to a page you already have.** Press **+ Section** in the AI chat panel, then describe the section or attach a screenshot. Only that section is added, and the rest of the page stays as it is. Before, a screenshot sent on a page with content replaced the whole page.
+ -  **Or just ask for it in the chat.** Type "Add a FAQ under the hero", and the AI adds the FAQ without rewriting the page. A request like "Shorten headlines" still changes the sections you have.
+ -  **Say where the section goes.** Name a place, such as "under the hero" or "at the top". Without one, the section goes below the section you selected, or at the end of the page. The reply tells you where it was added.
+ -  **Undo removes only the added section.** Changes you made elsewhere on the page after that stay.
+
 ### Version 1.12.0
 
 > December 18, 2026
