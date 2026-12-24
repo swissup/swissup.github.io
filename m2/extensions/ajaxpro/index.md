@@ -131,11 +131,15 @@ Streamline add-to-cart function and remove interruptions from the shopping proce
 
 * Animated - Add animated product into minicart. Default: No
 
+  > Works on Luma-based themes only, has no effect on Breeze.
+
 ### Listing Design
 
 ![Listing Section](/images/m2/ajaxpro/listing-section.png)
 
  * Validation - Enable/Disable product form validation before submitting at product listing page. Default: No
+
+  > Works on Luma-based themes only, has no effect on Breeze.
 
 ![Validation](/images/m2/ajaxpro/usage-validation.gif)
 
