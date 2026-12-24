@@ -8,6 +8,26 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.4.13
+
+> December 24, 2026
+
+ - Fix: the extension can be installed and updated with recent Composer versions again. A third-party library it requires was being rejected because of known security issues.
+ - Security: Medium — updated the third-party library that processes the text of customer messages.
+ - Fix: replied tickets are now closed automatically only after 30 days without changes. Before, they were all closed the following night.
+ - Fix: ticket notes no longer become unreadable after a customer reply or a bulk change of status or priority. This affected stores with *Enable Message Encryption* turned on.
+ - Fix: restoring a ticket from the archive no longer sends its old messages to the customer and your staff again.
+ - Please note: notes that were already damaged are repaired during the standard Magento upgrade (`setup:upgrade`). We recommend a database backup first. Notes that cannot be repaired are left as they are.
+
+### Version 1.4.12
+
+> December 3, 2026
+
+ - Fix: customers can reply to tickets again when reCAPTCHA is enabled for the new comment form.
+ - Fix: a failed reCAPTCHA check now shows a message instead of an error page, and the form is no longer submitted.
+ - Fix: reCAPTCHA now loads on Breeze themes when it is enabled only for the helpdesk forms.
+ - PHP 8.5 compatibility: fixed a warning for tickets without an order.
+
 ### Version 1.4.11
 
 > October 16, 2026
