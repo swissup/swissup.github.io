@@ -8,6 +8,18 @@ category: Cachewarmer
 
 # Changelog
 
+### Version 1.0.46
+
+> Dec 24, 2026
+
+ - Customers no longer see a page in the wrong currency, from the wrong store view or with guest prices after warm-up. This could happen on stores that use Varnish with Magento 2.4.7 or older.
+ - Store views that share one domain are now warmed with their own pages. Previously the main store view was opened instead.
+ - The *Customer Group* and *Currency* settings are removed. Warm-up now prepares pages for guests in the main currency of each store view, because pages for other groups and currencies were never prepared correctly.
+
+**Please note:** if your store uses Varnish and has several currencies, several store views on one domain, or customer groups selected in the old setting, flush the cache once after the update.
+
+**Upgrade note:** run `composer update`, then `bin/magento setup:upgrade` and `bin/magento setup:di:compile`. The list of pages is cleaned up automatically.
+
 ### Version 1.0.45
 
 > Dec 24, 2026
