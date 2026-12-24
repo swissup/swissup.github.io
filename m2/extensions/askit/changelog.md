@@ -11,6 +11,25 @@ category: AskIt
 
 # Changelog
 
+### Version 1.14.30
+
+> December 24, 2026
+
+ - Security: Low — error messages on the storefront no longer show technical details of your store.
+ - Fixed: ordinary questions, such as "Does it work with C++ projects?", were rejected as suspicious.
+ - Fixed: signed-in customers could be left without the question form when guests are not allowed to ask questions.
+ - Fixed: visitors kept seeing an old version of the page after a question was approved, changed or deleted.
+ - Fixed: a question or answer was saved, but the visitor saw an error if the notification email could not be sent.
+ - Fixed: the separate questions page of a product no longer opens when all of its questions are private.
+ - Fixed: editing an answer in the admin panel sent the "your question was answered" email to the wrong person. The email is now sent only for new answers, to the author of the question.
+ - Fixed: bulk actions with "Select All" in the admin panel could change or delete questions and answers you did not select.
+ - Fixed: "Assign to ..." and "Unassign" with "Select All" reported success but changed nothing.
+ - Fixed: the "Questions" tab of a product, category or CMS page listed all questions of the store.
+ - Fixed: a new question in the admin panel could take over the answers and products of the question opened before it.
+ - Fixed: sorting or filtering answers in the admin panel added a second "Add New Answer" form.
+ - Improved: pages with questions no longer load data of unrelated questions.
+ - **Please note:** after the update, run `bin/magento setup:di:compile` and flush the page cache once. Pages cached before the update will not refresh on their own when their questions change.
+
 ### Version 1.14.29
 
 > November 27, 2026
