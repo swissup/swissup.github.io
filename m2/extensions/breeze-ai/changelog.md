@@ -8,6 +8,14 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.13.2
+
+> December 24, 2026
+
+ -  **Choose where a new section goes.** When you add a section with **+ Section** or a screenshot, the AI chat now shows its position before you send the request, for example below the section you selected or at the end of the page. It follows your selection, and you can pick another place from the list.
+ -  **A bigger chat button.** The button in the page editor is larger and now reads "Breeze AI Chat". Its text stays easy to read when you point at it.
+ -  **The button no longer covers the settings.** When the settings of a section are open, the button stands beside them.
+
 ### Version 1.13.1
 
 > December 24, 2026
