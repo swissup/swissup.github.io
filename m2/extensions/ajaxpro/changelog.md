@@ -6,6 +6,19 @@ category: AjaxPro
 
 # Changelog
 
+### Version 1.7.47
+
+> December 24, 2026
+
+ -  Fixed Quick View staying stuck on the loading icon when a product could not be loaded. Your customers can now simply click it again.
+ -  Fixed an outdated product or cart popup opening by itself some time after a failed Quick View.
+ -  Fixed a double click on Add to Cart adding the product twice in Breeze based themes.
+ -  Fixed Add to Compare sending the same request several times, more with every click, in Luma based themes.
+ -  Fixed products being removed from the compare list without asking first in Luma based themes. The confirmation window is back.
+ -  Fixed an error inside an Ajax Pro popup also stopping the mini cart and store messages from updating.
+ -  Popups, compare and wishlist now ask your store for less data, so they respond a little faster.
+ -  **Please note:** if a developer customized Ajax Pro for your store, ask them to read the technical details of this release on GitHub before you update. No action is needed otherwise.
+
 ### Version 1.7.46
 
 > November 24, 2026
