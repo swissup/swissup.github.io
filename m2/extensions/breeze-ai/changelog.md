@@ -8,6 +8,15 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.13.1
+
+> December 24, 2026
+
+ -  **Changing one section no longer removes the others.** A request in the AI chat such as "Shorten headlines for the featured products section" could replace the whole page with that one section. Now only the sections you ask about change, and the rest stay exactly as they were.
+ -  **Sections go away only when you ask.** "Remove the newsletter" removes just the newsletter, and "make a new page about…" still replaces the page. If the AI's answer is unclear, the page stays as it is and the chat tells you so.
+ -  **Adding a section by typing works more reliably.** With some AI models, a request like "Add a FAQ under the hero" could rewrite the whole page and reset the settings of your sections. Now only the new section is added.
+ -  **The chat says what was done.** It names the sections it changed, added or removed. **Undo build** puts the page back as it was.
+
 ### Version 1.13.0
 
 > December 22, 2026
