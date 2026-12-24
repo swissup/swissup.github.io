@@ -8,6 +8,15 @@ category: Cachewarmer
 
 # Changelog
 
+### Version 1.0.47
+
+> Dec 24, 2026
+
+ - Store views with their own domain are now warmed correctly. On some stores with several domains, warm-up opened these pages but they were not saved, so your customers were still the first to load them.
+ - Pages of such store views that are already prepared are now shown as cached in the admin and are no longer warmed again and again.
+
+**Upgrade note:** run `composer update`, then `bin/magento setup:di:compile`. There is nothing to configure.
+
 ### Version 1.0.46
 
 > Dec 24, 2026
