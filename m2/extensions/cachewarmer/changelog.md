@@ -8,6 +8,18 @@ category: Cachewarmer
 
 # Changelog
 
+### Version 1.0.45
+
+> Dec 24, 2026
+
+ - Scheduled warm-up no longer stops after going through your store once. Previously it could stay idle until the whole cache was flushed, so your customers were the first to open pages that were not ready yet.
+ - Pages you have just updated are now warmed first, as intended.
+ - Removing or redirecting a page no longer empties the list of pages to warm.
+ - Updates to the list of pages now respect your *Stores* and *Page Types* settings and leave out disabled products. Previously this worked only after a full reindex.
+ - Pages that keep failing no longer slow down the warming of the rest of your store. They are tried again later.
+
+**Please note:** if warm-up had stopped on your store, your server will start receiving warm-up requests again after the update. To rebuild the list of pages right away, run `bin/magento indexer:reindex swissup_cachewarmer_requestentry` once.
+
 ### Version 1.0.44
 
 > Dec 21, 2026
