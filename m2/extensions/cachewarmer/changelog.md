@@ -8,6 +8,20 @@ category: Cachewarmer
 
 # Changelog
 
+### Version 1.1.0
+
+> Dec 24, 2026
+
+ - Warm-up now remembers which pages it has already opened. Every run continues with the pages that are still waiting, and pages opened recently come last.
+ - After the whole cache is flushed, your most important pages are prepared first: the home page, then products, categories and other pages.
+ - Reindexing no longer starts warm-up from the beginning. It is also faster and needs much less memory: 2 seconds instead of 10 on our test store with 220,000 pages.
+ - Disabled and hidden products are now left out also when no *Page Types* are selected.
+ - A failed reindex is now reported. Previously it looked successful even when the list of pages was not updated.
+
+**Please note:** after the update all pages are treated as not prepared yet, so warm-up goes through your store once from the beginning.
+
+**Upgrade note:** run `composer update`, then `bin/magento setup:upgrade` and `bin/magento setup:di:compile`. Warm-up does not work until `setup:upgrade` is done.
+
 ### Version 1.0.47
 
 > Dec 24, 2026
