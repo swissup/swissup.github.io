@@ -8,6 +8,15 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.4.14
+
+> December 24, 2026
+
+ - Fix: deleting an admin user no longer deletes the replies this person wrote in tickets. The replies stay in the ticket. Your customers see them as written by "Support".
+ - Fix: editing a message in a ticket no longer changes the status, priority, department and assigned user of the ticket itself. Before, this happened even if you closed the editing window with *Cancel* and then saved the ticket.
+ - Fix: after you edit a staff reply, its author is shown correctly right away.
+ - Please note: run the standard Magento upgrade (`setup:upgrade`) after updating, and before you delete any admin users. We recommend a database backup first. Replies that were already deleted cannot be restored by this update.
+
 ### Version 1.4.13
 
 > December 24, 2026
