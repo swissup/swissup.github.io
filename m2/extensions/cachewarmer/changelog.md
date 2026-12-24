@@ -8,6 +8,19 @@ category: Cachewarmer
 
 # Changelog
 
+### Version 1.2.0
+
+> Dec 24, 2026
+
+ - Security: Medium — the *Basic Authentication* password of one store view is no longer sent to the domains of your other store views.
+ - *Basic Authentication* and *Verify SSL Certificate* now work separately for each store view. Previously scheduled warm-up used the settings of the main store view everywhere, so pages of store views with another password were never prepared.
+ - Scheduled warm-up now skips store views where the module is disabled.
+ - *Cron* settings are now shown for the whole store only, because they apply to every store view at once. Your current values are kept.
+
+**Please note:** if the module is disabled for your main store view but enabled for another one, scheduled warm-up now starts working for that other store view. To keep it off, set *Cron → Enable* to *No*.
+
+**Upgrade note:** run `composer update`, then `bin/magento setup:upgrade` and `bin/magento setup:di:compile`. Warm-up does not work until both are done.
+
 ### Version 1.1.0
 
 > Dec 24, 2026
