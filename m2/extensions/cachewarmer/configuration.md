@@ -26,12 +26,10 @@ Option        | Description
 --------------|-----------------------------------------------
 Stores        | Select store(s). (if empty mean all selected)
 Page Types    | Select page types. (if empty mean all selected)
-Customer Group| Select customer groups. (if empty mean all selected)
-Currency      | Select currencies. (if empty mean all selected)
 
 when we run the command
 ```
-bin/magento index:reindex swissup_cachewarmer_requestentry
+bin/magento indexer:reindex swissup_cachewarmer_requestentry
 ```
 indexing process will fill cache warmer request entry table only by these options
 
