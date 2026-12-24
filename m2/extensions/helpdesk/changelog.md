@@ -8,6 +8,16 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.4.15
+
+> December 24, 2026
+
+ - Security: Medium — improved protection of the mailbox passwords saved in *Email Storages*. They are now stored encrypted and are no longer shown to the browser. To keep the saved password when you edit a mailbox, leave the field as it is.
+ - Fix: an email sent from several addresses at once now becomes a ticket. Before, it stayed in the mailbox and your staff never saw it. Replies go to the first address, and all senders are listed in the ticket notes.
+ - Fix: simple emails, such as those sent by scripts and devices, are no longer skipped when they do not say what type of content they have.
+ - Please note: run the standard Magento upgrade (`setup:upgrade`) after updating. It encrypts the passwords you already have, so there is no need to enter them again. We recommend a database backup first.
+ - Please note: emails that got stuck in your mailbox for these reasons can appear as new tickets after the update.
+
 ### Version 1.4.14
 
 > December 24, 2026
