@@ -8,6 +8,15 @@ category: Cachewarmer
 
 # Changelog
 
+### Version 1.2.1
+
+> Dec 24, 2026
+
+ - Products disabled or hidden in only one store view are now handled correctly. Previously a product disabled in your main store view was not warmed in the other ones, even where it was on sale.
+ - Products disabled only in another store view are no longer opened there by warm-up.
+
+**Upgrade note:** run `composer update`, then `bin/magento indexer:reindex swissup_cachewarmer_requestentry` once to correct the list of pages. If you update from a version older than 1.2.0, run `bin/magento setup:upgrade` and `bin/magento setup:di:compile` before it.
+
 ### Version 1.2.0
 
 > Dec 24, 2026
