@@ -11,6 +11,16 @@ category: AskIt
 
 # Changelog
 
+### Version 1.14.32
+
+> December 28, 2026
+
+ - Fixed: customers got an email about an answer to their question before the answer was published. The email is now sent once, when you make the answer visible in your store.
+ - Improved: customers now also get this email when you approve an answer written by another customer.
+ - Fixed: apostrophes and quotes in this email were shown as codes, such as `&apos;`.
+ - Fixed: with Google reCAPTCHA enabled, a question or answer could be lost without any message if the form was sent with a page reload.
+ - **Please note:** after the update, run `bin/magento setup:upgrade` and flush the cache. If you created unpublished answers before this update, their customers were already notified and will get one more email when you approve them.
+
 ### Version 1.14.31
 
 > December 28, 2026
