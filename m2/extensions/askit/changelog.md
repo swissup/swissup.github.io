@@ -11,6 +11,16 @@ category: AskIt
 
 # Changelog
 
+### Version 1.14.31
+
+> December 28, 2026
+
+ - Fixed: the "Ask Your Question" button on AMP pages led to a "page not found" error when there were no public questions yet. It now opens the question form on the regular version of the same page.
+ - Fixed: "Change Status" in the admin panel with no status selected hid the selected answers from your store. You now have to select a status.
+ - Fixed: the admin panel showed an error if the notification email could not be sent, although the answer was saved. Saving again created a duplicate. The answer is now saved once, and you see a warning about the email.
+ - Improved: question lists open faster in stores with many questions and answers.
+ - **Please note:** after the update, run `bin/magento setup:upgrade` and `bin/magento setup:di:compile`, then flush the cache. Answers that were hidden by an empty status before this update stay hidden until you set their status again.
+
 ### Version 1.14.30
 
 > December 24, 2026
