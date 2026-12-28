@@ -11,6 +11,15 @@ category: AskIt
 
 # Changelog
 
+### Version 1.14.33
+
+> December 28, 2026
+
+ - Fixed: customers could not reply to their own private question after you approved it, although the answer form was shown.
+ - Fixed: customers got an email about an answer to their question when you saved that answer with the status "Close", although such answers are hidden in your store. The email is now sent when you approve the answer.
+ - Fixed: customers can no longer vote for a closed answer.
+ - **Please note:** after the update, run `bin/magento setup:di:compile` and flush the cache. If you closed an answer before version 1.14.32 and approve it now, the customer gets an email about it, even if they were already notified.
+
 ### Version 1.14.32
 
 > December 28, 2026
