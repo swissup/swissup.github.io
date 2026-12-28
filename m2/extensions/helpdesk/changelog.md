@@ -8,6 +8,17 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.4.17
+
+> December 28, 2026
+
+ - Fix: customers and staff no longer receive an email about a ticket that could not be saved. Emails are now sent only after the ticket is saved.
+ - Fix: on Magento 2.4.8, when a customer answers an email from your staff, the answer is added to the same ticket even if the customer changed the subject. Before, it opened a new ticket.
+ - Fix: customers no longer receive the email meant for your staff when no reply template is selected for the department.
+ - Faster collection of emails in stores with many tickets.
+ - Please note: run the standard Magento upgrade (`setup:upgrade`) after updating. It can take longer than usual if you have a lot of tickets.
+ - Please note: if a developer turned off or changed the helpdesk emails in your store with custom code, ask them to check that code before you update. Otherwise, emails that were turned off may be sent again.
+
 ### Version 1.4.16
 
 > December 28, 2026
