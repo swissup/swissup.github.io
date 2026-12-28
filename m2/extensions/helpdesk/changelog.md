@@ -8,6 +8,16 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.4.16
+
+> December 28, 2026
+
+ - Fix: customer emails are no longer lost when a ticket cannot be created right away, for example because of a short database problem. This affected mailboxes connected over IMAP. The email is now tried again on the next check.
+ - Fix: an email that somebody opened in the mailbox before the helpdesk collected it is no longer deleted. It stays in the mailbox.
+ - Fix: emails without a valid sender address, such as those from servers, printers and mail delivery systems, now become tickets. Before, they were deleted or stayed in the mailbox. The original sender is shown in the ticket notes, and nothing is emailed until you enter a real address in the ticket.
+ - Please note: emails that are already marked as read now stay in an IMAP mailbox. To turn one into a ticket, mark it as unread.
+ - Please note: you may see more tickets from servers and devices than before. Add the senders you do not need to *Email Blacklist*.
+
 ### Version 1.4.15
 
 > December 24, 2026
@@ -16,7 +26,7 @@ category: Helpdesk
  - Fix: an email sent from several addresses at once now becomes a ticket. Before, it stayed in the mailbox and your staff never saw it. Replies go to the first address, and all senders are listed in the ticket notes.
  - Fix: simple emails, such as those sent by scripts and devices, are no longer skipped when they do not say what type of content they have.
  - Please note: run the standard Magento upgrade (`setup:upgrade`) after updating. It encrypts the passwords you already have, so there is no need to enter them again. We recommend a database backup first.
- - Please note: emails that got stuck in your mailbox for these reasons can appear as new tickets after the update.
+ - Please note: emails that got stuck in your mailbox for these reasons can appear as new tickets after the update. In mailboxes connected over IMAP, such emails may have been deleted earlier. This is fixed in version 1.4.16.
 
 ### Version 1.4.14
 
