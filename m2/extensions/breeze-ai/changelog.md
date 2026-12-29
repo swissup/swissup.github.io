@@ -8,6 +8,18 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.14.0
+
+> December 29, 2026
+
+ -  **Translate a page to another store view.** Open a CMS page built in Content Builder and press **Translate to Store View**. The AI creates a new, disabled page with the translated texts as a draft, and your original page stays as it is. Check the texts, publish the draft, then enable the page.
+ -  **Product sections show your real products.** Ask the AI chat for "a section with our jackets", and it fills the section with matching products or a category from your store. If nothing matches, the build notes tell you.
+ -  **Banner text stays readable.** Banners built by the AI could have text that was hard to see, or text running over the edge of the picture. The text color and position now fit the background.
+ -  **Clean placeholder images.** Placeholder pictures no longer carry a large label that looked like a second headline.
+ -  **Fixed an error in the store's REST API description.** With Breeze AI installed, the page that describes your store's API for other services could return an error.
+ -  **Ready for PHP 8.5 image handling.** Image processing no longer causes warnings on PHP 8.5.
+ -  **Please note:** after updating, run `bin/magento setup:upgrade` and `bin/magento setup:di:compile`. This version adds a new database table.
+
 ### Version 1.13.2
 
 > December 24, 2026
