@@ -8,6 +8,15 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.4.19
+
+> December 29, 2026
+
+ - Fix: a click on a ticket in the *Tickets* tab of a customer in the admin panel now opens that ticket. Before, it opened an empty form for a new ticket.
+ - Fix: *Enable customer notification* now works for each store view when your staff reply to a ticket. Before, the value set for a separate store view could be ignored.
+ - Fix: copies of emails now go to the *Archive email* set for the store view of the ticket.
+ - Please note: if you use different values of these two settings for separate store views, check them in *Helpdesk → Mail Settings* before you update. Customers of such a store view can start or stop receiving emails about replies from your staff. If the values are the same everywhere, nothing changes.
+
 ### Version 1.4.18
 
 > December 29, 2026
