@@ -8,6 +8,14 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.4.20
+
+> December 29, 2026
+
+ - Security: Medium — improved protection of archived tickets. When *Enable Message Encryption* is on, the ticket archive is now encrypted too, including notes and messages. Restoring tickets works as before, also for tickets you archived earlier.
+ - Please note: run the standard Magento upgrade (`setup:upgrade`) after updating. If *Enable Message Encryption* is on, it also encrypts the tickets that are already in the archive.
+ - Please note: backups made before the update are not changed. If your ticket notes contain passwords, we recommend changing them.
+
 ### Version 1.4.19
 
 > December 29, 2026
