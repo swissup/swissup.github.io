@@ -7,6 +7,20 @@ category: Ajax Layered Navigation
 
 # Changelog
 
+### Version 1.8.1
+
+> December 29, 2026
+
+ - **Filter button works on tablets**: on tablets and in narrow browser windows the filter button was visible but did nothing. It now opens the filters.
+ - **Price filter stays reset**: resetting the price right after typing a new one could bring the old price back. Empty price fields and quickly entered "from" and "to" values are now handled correctly too.
+ - **Filters always open the first page**: choosing a color, a size or several options while on page 2 could show your customers an empty page.
+ - **"More Products" loads the right products**: after going back to a category, mostly on iPhone, the button could add wrong products and show a wrong product count.
+ - **Search inside a filter works right away**: in Breeze based themes it started with a delay of a few seconds.
+ - **"☆ & Up" shows all products**: this rating option left out products without reviews, although its number included them.
+ - **Correct filter numbers for very large searches**: when a search found more than 10,000 products, some numbers next to the filter options could be too low.
+ - **Lighter category pages**: collapsed filters no longer load their content in advance in Breeze based themes, and scrolling takes less work for the browser.
+ - **Please note:** filters now open and close without animation, and a narrow browser window on a computer shows the same filters as a phone. No action is needed. If your theme overrides this module's JavaScript or styles, check your filters after the update.
+
 ### Version 1.8.0
 
 > December 15, 2026
