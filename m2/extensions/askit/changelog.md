@@ -11,6 +11,12 @@ category: AskIt
 
 # Changelog
 
+### Version 1.14.35
+
+> December 29, 2026
+
+ - Fixed: in rare cases a question or answer was not saved if another error had just happened in your store, for example when a product could not be added to the cart. The customer could also see a "page not found" page.
+
 ### Version 1.14.34
 
 > December 29, 2026
