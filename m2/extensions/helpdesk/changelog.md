@@ -8,6 +8,17 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.4.18
+
+> December 29, 2026
+
+ - Fix: when your staff reply to a ticket from the admin panel, the link in the customer's email opens the ticket in your store again. Since version 1.4.11 it led to the admin login page.
+ - Fix: the ticket link in emails to your staff now opens the ticket. Before, it opened the admin start page. Staff members need to be signed in to the admin panel first.
+ - Fix: the store you choose in a ticket in the admin panel is now saved. Before, the choice was ignored without any message. New tickets start with your default store view.
+ - Internal improvements that make the extension easier to maintain.
+ - Please note: tickets saved earlier with the wrong store are not changed. If your store has several store views, you can correct the store in the ticket itself.
+ - Please note: if a developer extended the helpdesk with custom code, ask them to check that code before you update.
+
 ### Version 1.4.17
 
 > December 28, 2026
