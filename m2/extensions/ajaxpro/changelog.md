@@ -6,6 +6,15 @@ category: AjaxPro
 
 # Changelog
 
+### Version 1.7.48
+
+> December 29, 2026
+
+ -  Fixed Ajax Pro popups not opening in Breeze based themes when merging or bundling of JavaScript files is enabled. Products were added to the cart, but your customers saw no popup.
+ -  Fixed the "not enough items" message disappearing from the product page after half a second. It now stays on screen.
+ -  Fixed an empty cart popup opening over that message when the product was not added to the cart.
+ -  **Please note:** flush the full page cache, and Varnish if you use it, after the update. Otherwise previously saved pages may fail to open the product options popup.
+
 ### Version 1.7.47
 
 > December 24, 2026
