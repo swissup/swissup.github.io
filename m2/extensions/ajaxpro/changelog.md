@@ -6,6 +6,13 @@ category: AjaxPro
 
 # Changelog
 
+### Version 1.7.49
+
+> December 29, 2026
+
+ -  Fixed the cart popup not opening when a customer clicks Add to Cart right after the page has loaded. The product was added, but your customer saw no popup.
+ -  **Please note:** flush the cache after the update. If your store combines JavaScript files into bundles, rebuild them too, otherwise it keeps using the old version.
+
 ### Version 1.7.48
 
 > December 29, 2026
