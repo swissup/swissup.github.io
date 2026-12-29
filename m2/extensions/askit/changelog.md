@@ -11,6 +11,13 @@ category: AskIt
 
 # Changelog
 
+### Version 1.14.34
+
+> December 29, 2026
+
+ - Security: Medium — improved protection of answers to private and unpublished questions.
+ - **Please note:** after the update, run `bin/magento setup:di:compile` and flush the cache. If your store has custom code that changes AskIt, ask your developer to test it with this version before you update.
+
 ### Version 1.14.33
 
 > December 28, 2026
