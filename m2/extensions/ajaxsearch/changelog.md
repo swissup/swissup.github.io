@@ -6,6 +6,13 @@ category: AjaxSearch
 
 # Changelog
 
+### Version 1.15.1
+
+> December 29, 2026
+
+ -  **No search on the checkout page**: if your checkout keeps the full store header, the search icon could do nothing on phones in Breeze based themes. The search is now hidden there, so nothing leads your customers away from the payment.
+ -  **Please note:** the search is hidden on the checkout page on computers too, in all themes. Flush the cache after the update. All other pages keep the search.
+
 ### Version 1.15.0
 
 > October 20, 2026
