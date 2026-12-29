@@ -7,6 +7,14 @@ category: Ajax Layered Navigation
 
 # Changelog
 
+### Version 1.8.2
+
+> December 29, 2026
+
+ - **The browser's Back button restores your products**: after choosing a filter, going back changed the page address but left the filtered products on the screen. Back and Forward now show the products your customer saw at that step.
+ - **"More Products" appears in time on phones**: in Breeze based themes with a long description below the products, the button could show up only after the description, or not at all in categories without filters. It is now there at the end of the product list.
+ - **Please note:** flush the cache after the update. If your store combines JavaScript files into bundles, rebuild them too, otherwise it keeps using the old version. After scrolling through several pages of products, Back shows one of those pages, not all of them.
+
 ### Version 1.8.1
 
 > December 29, 2026
