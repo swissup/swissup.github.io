@@ -8,6 +8,14 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.15.0
+
+> December 29, 2026
+
+ -  **Choose which files for AI agents your store serves.** Breeze AI adds two files that tell AI agents about your store: `/llms.txt` and `/.well-known/ai-plugin.json`. You can now turn each of them off, for the whole store or for one store view, in **Breeze AI → Files For AI Agents**. This helps when another extension provides its own `llms.txt`: turn ours off, and theirs is shown.
+ -  **Turning Breeze AI off now removes these files too.** Before, they stayed available even with the module disabled in its settings.
+ -  **Please note:** both files stay on by default. After updating, run `bin/magento setup:di:compile`.
+
 ### Version 1.14.0
 
 > December 29, 2026
