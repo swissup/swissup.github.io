@@ -8,6 +8,13 @@ category: Email
 
 # Changelog
 
+### Version 0.7.16
+
+> December 29, 2026
+
+ - Fixed email services that stopped sending after a bulk status change: using *Enable* or *Disable* for selected services in *Email Services* damaged their saved passwords. Passwords now stay intact.
+ - **Please note:** if you used these bulk actions before, open each affected service, enter its password again and save.
+
 ### Version 0.7.15
 
 > October 12, 2026
