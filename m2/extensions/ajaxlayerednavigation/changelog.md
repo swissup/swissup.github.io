@@ -7,6 +7,14 @@ category: Ajax Layered Navigation
 
 # Changelog
 
+### Version 1.9.0
+
+> December 29, 2026
+
+ - **Ukrainian and Russian translations**: the filters, their buttons and the names of the module settings are now translated for Ukrainian and Russian stores.
+ - **Easier translation into other languages**: the English text file of the module now has the phrases that were missing, so you can use it as a full list for your own translation.
+ - **Please note:** if your store runs in production mode, deploy the static content again after the update, then flush the cache. Otherwise some buttons stay in English. The texts of Magento itself, such as the number of products above the list, need a language pack.
+
 ### Version 1.8.2
 
 > December 29, 2026
