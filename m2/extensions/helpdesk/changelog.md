@@ -8,6 +8,20 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.5.0
+
+> December 30, 2026
+
+ - Added: shared customer notes. Your staff can keep one note about a customer and see it in all tickets of this customer. Open a ticket and find *Customer Notes (shared)* in the *Custom Info* section. Customers never see these notes, and they are always stored encrypted.
+ - Security: Medium — improved protection of passwords in ticket notes. Ticket notes and newly archived tickets are now always stored encrypted, even when *Enable Message Encryption* is off.
+ - Security: Low — improved protection of customer passwords in the ticket form. If your form asks for access details, those sections are now closed until the customer opens them, and the browser is asked not to fill in saved passwords.
+ - Fix: access details that customers enter in the ticket form are saved in the ticket notes again. Since version 1.4.0 they were lost without any message. This applies only to stores where the form asks for them.
+ - Fix: tickets restored from the archive keep the order of messages and show who wrote each one.
+ - Fix: very long ticket notes are no longer cut off.
+ - Please note: run the standard Magento upgrade (`setup:upgrade`) after updating.
+ - Please note: staff members with limited permissions do not see the shared notes until you allow it. Turn on *View and Edit Customer Notes* for their role in *System → Permissions → User Roles*.
+ - Please note: notes written before the update are encrypted the next time you change the ticket. Tickets that are already in the archive stay as they are.
+
 ### Version 1.4.20
 
 > December 29, 2026
