@@ -1,64 +1,72 @@
 ---
 layout: default
 title: Breeze AI
-description: AI content generation and translation for Magento 2 — products, categories and CMS pages, powered by OpenAI, Claude or Gemini
-keywords: magento 2 ai, ai content generation, ai translation, breeze ai, openai, claude, gemini
+description: AI page builder, content generation and translation for Magento 2 — pages, products and categories, powered by OpenAI, Claude or Gemini
+keywords: magento 2 ai, ai page builder, ai content generation, ai translation, breeze ai, openai, claude, gemini
 category: Breeze AI
 extension_id: breeze-ai
 ---
 
 # Breeze AI
 
-AI-powered content generation and translation for Magento 2.
+AI assistant for the Magento 2 admin. It builds pages, writes texts and
+translates them. It works with OpenAI, Anthropic Claude and Google Gemini. You
+use your own API key and pay the AI provider directly.
 
-Breeze AI adds a generate/translate assistant to the product, category and CMS
-page edit pages, and a bulk action to process many entities at once. It works
-with OpenAI, Anthropic Claude and Google Gemini — you bring your own API key.
+### What it does
 
-## Features
+-   **[Builds pages in a chat](ai-chat/).** Describe a page or attach a
+    screenshot of a design, check the plan, and get a page in Breeze Content
+    Builder. Add, change, move and remove sections the same way.
+-   **[Shows your real products](ai-chat/#show-real-products).** Ask for "a
+    section with our jackets", and the section is filled from your catalog.
+-   **[Translates a page to another store view](translate-page/).** The
+    translation is a separate, disabled page that you review first.
+-   **[Writes product and category texts](product-category-content/).** Buttons
+    next to the fields generate or translate one text at a time.
+-   **[Works on many items at once](bulk-action/).** Generate or translate texts
+    for many products and categories, or build many pages, in the background.
+-   **[Keeps the old values](run-history/).** See what a bulk run changed and
+    restore a field, a product or the whole run.
+-   **[Speaks to AI agents](ai-agents/).** `llms.txt`, `ai-plugin.json` and an
+    MCP server for tools such as Claude Code.
 
-- **Generate content** from reusable prompt templates (name, description, short
-  description, meta fields, …) right on the edit page.
-- **Translate content** into any store view's language, preserving HTML.
-- **Bulk action** — generate or translate across many products/categories in the
-  background via the message queue.
-- **Bulk translate covers more than text:**
-  - store-scoped custom text/textarea attributes (discovered automatically)
-  - image alt-text labels (base / small / thumbnail)
-  - per-gallery-image labels
-  - video title and description
-  - customizable option titles and value titles
-  - translate to one store view or **all store views** at once
-- **Multiple providers** — OpenAI, Claude, Gemini; configure one or more AI models.
-- **Prompt management** — create and assign your own prompt templates per field.
-- **AI discovery** — exposes `llms.txt` and `/.well-known/ai-plugin.json` so AI
-  agents can discover the store's catalog API.
-
-## Contents
+### Contents
 
  1. [Installation](installation/)
- 2. [Changelog](changelog/)
+ 2. [Getting started](getting-started/)
+ 3. [Breeze AI Chat](ai-chat/)
+ 4. [Translate a page to another store view](translate-page/)
+ 5. [Product and category content](product-category-content/)
+ 6. [AI Bulk Action](bulk-action/)
+ 7. [AI Run History](run-history/)
+ 8. [Configuration](configuration/)
+ 9. [Files for AI agents and MCP server](ai-agents/)
+10. [Known limits](known-limits/)
+11. [Changelog](changelog/)
 
-## Quick Start
+### Quick start
 
-1. **Install** the module (see [Installation](installation/)).
-2. **Add an AI model:** go to **Swissup > Breeze AI > Models > Add New**, pick a
-   provider (OpenAI / Claude / Gemini), paste your API key, mark it as default.
-3. **Enable** the module under **Stores > Configuration > Swissup > Breeze AI**.
-4. **Generate / translate:**
-   - On a product, category or CMS page edit page, use the **AI Generate** /
-     **AI Translate** buttons next to supported fields.
-   - For many entities at once, go to **Swissup > Breeze AI > AI Bulk Action**,
-     choose the entity type, task, store view and fields, then select items and run.
+ 1. [Install](installation/) the module.
+ 2. Go to **Swissup > Breeze AI > Models**, press **Add New Model**, choose a
+    provider and a model, paste your API key, set **Enabled** and
+    **Set as Default** to **Yes**, and save.
+ 3. Open a CMS page in Content Builder and press **Breeze AI Chat**, or open a
+    product and press **AI Generate** next to a field.
 
-## Requirements
+[Getting started](getting-started/) explains each step.
 
-- Magento 2.4.x
-- PHP 7.4, 8.0, 8.1 or 8.2
-- `swissup/module-core`
-- An API key for at least one provider (OpenAI, Claude or Gemini)
+### Requirements
 
-## Support
+-   Magento 2.4.x
+-   PHP 8.2 or newer
+-   `swissup/module-core`
+-   An API key of at least one provider: OpenAI, Claude or Gemini
+-   Breeze Content Builder, for the chat, page translation and page building.
+    Version 1.3.0 or newer is recommended. Product and category texts work
+    without it.
 
-- **Issues**: [GitHub Issues](https://github.com/breezefront/module-breeze-ai/issues)
-- **Source Code**: [GitHub Repository](https://github.com/breezefront/module-breeze-ai)
+### Support
+
+-   **Issues**: [GitHub Issues](https://github.com/breezefront/module-breeze-ai/issues)
+-   **Source Code**: [GitHub Repository](https://github.com/breezefront/module-breeze-ai)
