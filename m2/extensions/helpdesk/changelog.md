@@ -8,6 +8,16 @@ category: Helpdesk
 
 # Changelog
 
+### Version 1.5.1
+
+> December 30, 2026
+
+ - Fix: ticket notes no longer look empty after the update to 1.5.0. This could happen in stores where *Enable Message Encryption* was turned on and later turned off, mostly in tickets that were closed automatically. The update brings these notes back.
+ - Security: Medium — improved protection of passwords in older tickets. The update encrypts all ticket notes and archived tickets you already have, so you no longer need to change each ticket.
+ - Please note: run the standard Magento upgrade (`setup:upgrade`) after updating. We recommend a database backup first.
+ - Please note: if you already use 1.5.0, do not save tickets whose notes are unexpectedly empty until you update. Saving such a ticket in 1.5.0 erases its notes, and the update cannot bring them back.
+ - Please note: backups made before the update are not changed. If your ticket notes contain passwords, we recommend changing them.
+
 ### Version 1.5.0
 
 > December 30, 2026
