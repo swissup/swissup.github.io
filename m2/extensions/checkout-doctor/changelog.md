@@ -7,6 +7,15 @@ category: Checkout Doctor
 
 # Changelog
 
+### Version 1.0.18
+
+> December 30, 2026
+
+ -  Fix possibility of the cart becoming empty after signing in during checkout.
+ -  Track logged warnings that carry an exception as errors.
+ -  Show the blocked inline code in CSP errors.
+ -  Catch CSP violations raised before the tracker is loaded.
+
 ### Version 1.0.17
 
 > December 2, 2026
