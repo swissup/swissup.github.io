@@ -22,8 +22,8 @@ the module does not do, so that it is not a surprise.
 -   One screenshot can be attached to a message.
 -   **Undo build** works for the last build only. The conversation is lost when you reload the
     page.
--   A request that takes longer than three minutes is stopped in the browser. Build fewer sections
-    at a time, or choose a faster model.
+-   A request that takes longer than ten minutes is stopped in the browser. Each section of a build
+    is a request of its own. Choose a faster model if this happens.
 
 ### Products
 

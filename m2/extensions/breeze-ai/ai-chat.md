@@ -70,7 +70,25 @@ the picture".
     used when the page is built.
 
 Press **Build 4 sections** (the number is yours). This usually takes two or three
-minutes. You can keep the tab open and wait.
+minutes. Keep the tab open and wait. The chat shows which section is being built,
+such as "section 4 of 9", and which ones are ready. The page changes once, when
+all sections are built.
+
+#### If the build stops
+
+When the AI service does not answer, your balance runs out or your admin session
+ends, the build pauses. The sections that are ready are kept, and the chat tells
+you the reason. Then choose:
+
+-   **Continue** builds the sections that are left.
+-   **Use the 3 built** (the number is yours) puts only the ready sections on the
+    page.
+-   **Back to the plan** drops the ready sections. Building them again is billed
+    again, so the chat asks first.
+
+If your admin session has ended, do not reload the page, because the ready
+sections would be lost. Sign in again in another tab, come back and press
+**Continue**.
 
 #### Check the result
 

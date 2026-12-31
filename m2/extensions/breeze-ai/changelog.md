@@ -8,6 +8,17 @@ category: Breeze AI
 
 # Changelog
 
+### Version 1.16.0
+
+> December 31, 2026
+
+ -  **See which section is being built.** While the AI chat builds a page, it now shows a progress bar, the number of the section, such as "section 4 of 9", and which sections are ready.
+ -  **A problem no longer costs you the whole page.** If the AI service stops answering, your balance runs out or your admin session ends, the build pauses and keeps the sections that are ready. You can continue, use what is built, or go back to the plan.
+ -  **Long builds are not cut off after three minutes.** The chat now waits up to ten minutes for each section, so slower AI models can finish.
+ -  **Shorter build notes.** The note that explains why no pictures were generated is shown once, not for every section.
+ -  **Prompt settings are clearer.** Product Name and Category Name can now be chosen in **Target Fields**, and the hint lists the placeholders that work. **Default Target Field** is removed, because it had no effect.
+ -  **Clearer message after translating for all store views.** It now says that the translations are already saved.
+
 ### Version 1.15.0
 
 > December 29, 2026
